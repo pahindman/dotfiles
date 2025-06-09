@@ -28,5 +28,7 @@
 	verbose = true
 [fetch]
 	prune = true
+[merge]
+	rerere = true
 [remote]
 	pushDefault = origin
