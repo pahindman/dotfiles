@@ -30,5 +30,6 @@
 	prune = true
 [merge]
 	rerere = true
+	tool = nvimdiff
 [remote]
 	pushDefault = origin
