@@ -25,5 +25,7 @@
 	prompt = false
 [commit]
 	verbose = true
+[fetch]
+	prune = true
 [remote]
 	pushDefault = origin
