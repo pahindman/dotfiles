@@ -15,6 +15,7 @@
 	defaultBranch = main
 [alias]
 	sb = show-branch
+	lsu = log @{u}..
 [rebase]
 	autosquash = true
 [include]
