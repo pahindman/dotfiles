@@ -21,7 +21,9 @@ Control-l: clear-screen
 "dw": kill-word
 "dd": kill-whole-line
 "db": backward-kill-word
-"guw": downcase-word
+# ble.sh implements this (seldom used) keymap and conflicts with it, so I'm commenting it
+# out for now.
+#"guw": downcase-word
 "cc": "ddi"
 "cw": "dwi"
 "cb": "dbi"
