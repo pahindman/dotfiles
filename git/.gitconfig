@@ -1,0 +1,35 @@
+[user]
+	name = Phil Hindman
+	email = pahindman@user.noreply.github.com
+[core]
+	excludesfile=~/.gitignore
+[branch]
+	autosetupmerge=inherit
+	autosetuprebase=always
+[push]
+	default = current
+	autoSetupRemote = true
+[pull]
+	rebase = true
+[init]
+	defaultBranch = main
+[alias]
+	sb = show-branch
+	lsu = log @{u}..
+[rebase]
+	autosquash = true
+[include]
+	path = .gitconfig.local
+[diff]
+	tool = nvimdiff
+[difftool]
+	prompt = false
+[commit]
+	verbose = true
+[fetch]
+	prune = true
+[merge]
+	rerere = true
+	tool = nvimdiff
+[remote]
+	pushDefault = origin
